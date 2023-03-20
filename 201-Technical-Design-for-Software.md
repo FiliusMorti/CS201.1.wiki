@@ -3,6 +3,8 @@
 ###  Developers: John Adams
 
 
+***
+
 
 ## Table of Contents
 1. Cover page
@@ -24,3 +26,9 @@
    - UI Diagrams in Lo-Fi
 8. Final Thoughts
 9. References and Sources
+
+
+***
+
+
+## Executive Summary
