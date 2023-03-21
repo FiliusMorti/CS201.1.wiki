@@ -40,3 +40,19 @@ _To create an action-adventure platformer with fantasy elements that tells a tal
 The Path to Valhalla is a 2D Metroidvania style single player game with some platformer influences. It follows the player's character, who was reared in the Old Norse world as an axe-wielding berserker fighting with clan members so that, upon death, they will be permitted access to Valhalla so that they may feast and drink with Odin and speak of fights and the powerful monsters that they have slaughtered over food and drink. The player first needs to prove to their clan that they are a fierce warrior before they can be granted the honour. The player has to repel waves of adversaries, including, to mention a few, ogres, slimes, and the undead.
 
 The player will travel around the English countryside that their forefathers had settled in, passing through lush woodlands, lively villages, and the occasional dungeon. The player's character must defeat all foes in each region to gather food and war trophies that they can then bring back to their clan to celebrate conquests as they advance towards Valhalla.
+
+### Themes
+
+* Environment
+   - There are numerous different species living in the habitat the player character is in. As previously noted, the player will encounter a variety of monsters as well as a number of NPCs who will give them objectives so they can advance on the path to Valhalla.
+* Honour
+   - Honor is akin to a code for a Vikingr. It's crucial for them to uphold honour in the Old Norse world if they want to enter Valhalla. The player's character is determined to venture forth into the world to uphold the honour of their clan by becoming increasingly recognisable throughout the regions as someone to be admired by their own people and dreaded by those who stand in their way.
+* Power
+   - By fulfilling objectives to help the clan by being able to provide for them, the player's character will become a more recognisable Vikingr. By rising to the position of clan Jarl, the player will be able to increase both their wealth and power.
+* Valhalla
+   - Only the slain warriors that the god Odin regarded deserving and brave enough could reach Valhalla, therefore the thought of an afterlife in Valhalla was a powerful motivational force for the Vikings, especially before they entered combat. The Vikings' manner of life and how they honoured the dead were influenced by this concept.
+
+
+### Selling Points
+
+## 
