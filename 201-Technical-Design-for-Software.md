@@ -76,4 +76,9 @@ The player will travel around the English countryside that their forefathers had
 * Budget: $ 
 * Software Supported: 
 
-### Target Audience
+## Target Audience
+The genre of Metroidvania games has been increasingly popular among gamers of all ages as a result of the games' well-liked gameplay features, which include side-scrolling, platformer stages, a big, interconnected map, etc.
+
+As a result, The Way of Valhalla is intended for both teenagers and adults. Although anyone from the age of 13 and up is the official target playing audience, the vast majority of the suggested target audience ages are between the ages of 13 and 40. The target audiences of games with comparable themes, aesthetics, or gameplay mechanics were investigated in order to establish this baseline age range.
+
+Our game would be aimed at anyone who appreciates a 2D platformer experience that follows an exploratory, action-packed story-driven journey with a variety of NPC's, opponents and collectibles to find and use to unlock new regions. The game would follow the gameplay style that makes this genre what it is.
