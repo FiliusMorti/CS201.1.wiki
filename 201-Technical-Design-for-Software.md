@@ -74,7 +74,7 @@ The player will travel around the English countryside that their forefathers had
 * Team size: One person. Design and Programming
 * Project Methodology: By putting down the tasks in a way that makes it simple to keep track of what has to be done and what has already been done, the Kaban Methodology is used within an agile framework to ensure that the project is delivered by the deadlines outlined in advance.
 * Budget: $ 
-* Software Supported: 
+* Supported Software: 
 
 ## Target Audience
 The genre of Metroidvania games has been increasingly popular among gamers of all ages as a result of the games' well-liked gameplay features, which include side-scrolling, platformer stages, a big, interconnected map, etc.
