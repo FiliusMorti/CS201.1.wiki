@@ -14,6 +14,7 @@
    - Themes
    - Selling Points
 3. Project Parameters
+   - Constaints
 4. Target Audience
 5. Gameplay Overview
    - Core Functionality and Mechanics
@@ -55,4 +56,22 @@ The player will travel around the English countryside that their forefathers had
 
 ### Selling Points
 
-## 
+## Project Paramaters
+
+### Constaints
+* Project Duration: 10/03/2023 - 26/03/2023
+* Alpha Testing Start Date: 24/04/2023
+* Engine: Unity
+* Planned Timeline Development: [Timeline Here](https://trello.com/b/tyKmCiMt/the-path-to-valhalla)
+* Minimum Requirements
+  - OS: Windows 7 or Higher
+  - CPU: Intel Pentium 4 2.00GHz
+  - GPU: ATI FireGL V7350
+  - RAM: 4GB
+  - Storage: 1GB
+  - Direct X: Version 10
+* Primary Programming Language: C# with Unity 
+* Team size: One person. Design and Programming
+* Project Methodology: By putting down the tasks in a way that makes it simple to keep track of what has to be done and what has already been done, the Kaban Methodology is used within an agile framework to ensure that the project is delivered by the deadlines outlined in advance.
+* Budget: $ 
+* Software Supported: 
