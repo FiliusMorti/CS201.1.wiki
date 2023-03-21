@@ -1,4 +1,4 @@
-# Game Name
+# The Road to Valhalla (Working Title)
 
 ###  Developers: John Adams
 
@@ -32,3 +32,7 @@
 
 
 ## Executive Summary
+
+### Overview
+
+The Road to Valhalla is a 2D platformer which seeks to fit within the Metroidvania subgenre, something I particularly appreciate. The sudden boom in the indie market over the past few years has given players the opportunity to imagine the unlimited possibilities the genre can carry while yet adhering to the traditional platforming style. I knew I would like to include a topic that I had previously found interesting and had incorporated into some of my twitch.tv livestreams when I was originally considering the early concepts and design ideas surrounding this game. After giving that some thought, I decided I wanted to use a Vikingr Fantasy setting for my theme.
