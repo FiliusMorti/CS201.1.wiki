@@ -182,7 +182,7 @@ There will be a save point system that functions similarly to the one in Hollow 
 
 Title Screen
 
-![Title Screen](https://www.figma.com/proto/KViCsX8G3C2WpqUUaQVHC5/The-Path-To-Valhalla-LoFi-Diagram-v.0.01?node-id=1-3&scaling=contain&page-id=0%3A1)
+![Title Screen](https://github.com/FiliusMorti/CS201.1/blob/main/Title%20Screen.jpg)
 
 Pause Menu
 
