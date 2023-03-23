@@ -145,3 +145,34 @@ I looked at various games within the similar genre of play-style in order to gai
 It was important to me to use UI components that complemented the gameplay and its dynamics. Ultimately, I choose to employ a hybrid of diegetic and non-diegetic UI design. UI components like the experience meter and the things gathered would be considered non-diegetic because they affect the game but are not a part of the playable world. Instead, they give the player the information they require about the game environment. However, some of the game's components that I had in mind would be more diegetic in both design and thought. The diegetic category would include things like an inventory system, a potential map element that the player would add to as they explored the world, and more. In order to create a satisfying gaming experience, I intend to strike a balance between non-diegetic and diegetic aspects.
 
 When I started to actually consider what type of game I wanted to build, I started to question why I wanted to make a platformer in the first place. Initially, I wanted a more minimal approach to the UI. Platform games hold a special place in my heart because I grew up playing them, starting with the original PS1 [Crash Bandicoot](https://en.wikipedia.org/wiki/Crash_Bandicoot_(video_game)), which isn't a 2D platformer but still holds a special place in my heart, and continuing with more recent titles like [Hollow Knight](https://store.steampowered.com/app/367520/Hollow_Knight/) and [Ori and the Blind Forest](https://store.steampowered.com/app/261570/Ori_and_the_Blind_Forest/). As a result, I've chosen to try to emulate these games in my own work by choosing a more vintage pixelated art style reminiscent of the platforming games from the late 1980s and early 1990s, a user interface that matches the theme of these nostalgic games, and generally making an effort to create a game that, in my opinion, brings back the platformer game style in a generation of AAA games that seem to have taken over the industry. This is not to suggest that I don't engage in AAA games because I enjoy playing them, as do many other people, but for this project, my interest in the Viking theme and nostalgia served as my main inspirations.
+
+### Initial concept ideas
+
+Ori and the Blind Forest
+
+![Ori and the Blind Forest Start Screen](https://www.gameuidatabase.com/uploads/OriandtheBlindForest04252020-081626_thumb.jpg)
+
+Hollow Knight
+
+![Hollow Knight Start Screen](https://www.gameuidatabase.com/uploads/HollowKnight04262020-103146.jpg)
+
+I intend to have the game's title in large format, taking up the upper middle area of the screen, using my design ideas and inspirations as a guide. This is a continuation of a pattern where the title occupies a sizable amount of the screen, as seen in the game screenshot shown above. To actively inform the player that this is a setting they will frequently encounter, the background of my title screen will show the town from the game.
+
+Hollow Knight
+
+![Hollow Knight Inventory Screen](https://external-preview.redd.it/L37rzxeExTsmnywopIoxFyzzQdIzhSsGk-jPWtCwJVU.jpg?auto=webp&s=0a813e36abcade1bf0ce48e28d59af8956fdd636)
+
+I drew a lot of inspiration from Hollow Knight for the game displays. The HP meter, abilities, and inventory system seemed to match my game well, albeit they would need to be changed to completely reflect the Vikings theme. 
+
+Ori and the Blind Forest
+
+![Ori and The Blind Forest Forest](https://cdn.cloudflare.steamstatic.com/steam/apps/261570/ss_c617379b9d195eed0342f3ecf86898513e702b96.1920x1080.jpg?t=1667504148)
+
+Hollow Knight
+
+![Hollow Knight Save Point](https://steamuserimages-a.akamaihd.net/ugc/92726830873361259/8635EC3AEED3A4452CC070DD6DFD538AD825BD2E/?imw=1024&imh=576&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true)
+
+![Hollow Knight Death Screen](https://i.redd.it/sg9mdxzmtfy51.jpg)
+
+There will be a save point system that functions similarly to the one in Hollow Knight.
+
