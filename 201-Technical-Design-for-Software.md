@@ -23,7 +23,7 @@
 7. UI
    - UI Overview
    - Initial concept ideas
-   - UI Diagrams in Lo-Fi
+   - Lo-Fi UI Diagrams 
 8. Final Thoughts
 9. References and Sources
 
@@ -176,7 +176,7 @@ Hollow Knight
 
 There will be a save point system that functions similarly to the one in Hollow Knight.
 
-### UI Diagrams in Lo-Fi
+### Lo-Fi UI Diagrams 
 
 [Link to Figma Lo-Fi board](https://www.figma.com/file/KViCsX8G3C2WpqUUaQVHC5/The-Path-To-Valhalla-LoFi-Diagram-v.0.01?node-id=0-1&t=QHEgy754xyijAgaa-0)
 
