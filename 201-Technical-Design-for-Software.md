@@ -174,3 +174,36 @@ Hollow Knight
 
 ![Hollow Knight Death Screen](https://i.redd.it/sg9mdxzmtfy51.jpg)
 
+There will be a save point system that functions similarly to the one in Hollow Knight.
+
+### UI Diagrams in Lo-Fi
+
+[Link to Figma Lo-Fi board](https://www.figma.com/file/KViCsX8G3C2WpqUUaQVHC5/The-Path-To-Valhalla-LoFi-Diagram-v.0.01?node-id=0-1&t=QHEgy754xyijAgaa-0)
+
+Title Screen
+
+![Title Screen](https://www.figma.com/proto/KViCsX8G3C2WpqUUaQVHC5/The-Path-To-Valhalla-LoFi-Diagram-v.0.01?node-id=1-3&scaling=contain&page-id=0%3A1)
+
+Pause Menu
+
+![Pause Menu](https://www.figma.com/proto/KViCsX8G3C2WpqUUaQVHC5/The-Path-To-Valhalla-LoFi-Diagram-v.0.01?node-id=1-18&scaling=contain&page-id=0%3A1)
+
+Player Screen
+
+![Player Screen](https://www.figma.com/proto/KViCsX8G3C2WpqUUaQVHC5/The-Path-To-Valhalla-LoFi-Diagram-v.0.01?node-id=1-58&scaling=contain&page-id=0%3A1)
+
+Death Screen
+
+![Death Screen](https://www.figma.com/proto/KViCsX8G3C2WpqUUaQVHC5/The-Path-To-Valhalla-LoFi-Diagram-v.0.01?node-id=1-79&scaling=contain&page-id=0%3A1)
+
+Options Menu
+
+![Options Menu](https://www.figma.com/proto/KViCsX8G3C2WpqUUaQVHC5/The-Path-To-Valhalla-LoFi-Diagram-v.0.01?node-id=1-36&scaling=contain&page-id=0%3A1)
+
+Audio Settings
+
+![Audio Settings](https://www.figma.com/proto/KViCsX8G3C2WpqUUaQVHC5/The-Path-To-Valhalla-LoFi-Diagram-v.0.01?node-id=1-41&scaling=contain&page-id=0%3A1)
+
+Video Settings
+
+![Video Settings](https://www.figma.com/proto/KViCsX8G3C2WpqUUaQVHC5/The-Path-To-Valhalla-LoFi-Diagram-v.0.01?node-id=1-49&scaling=contain&page-id=0%3A1)
