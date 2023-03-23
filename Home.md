@@ -73,3 +73,23 @@ Our game would be aimed at anyone who appreciates a 2D platformer experience tha
 Bringing the Valhalla and Honor themes into a Metroidvania game will also target players who generally play Viking and/or medieval/fantasy games and are looking for a more action-adventure themed game to play alongside their usual medieval-fantasy games. In order to draw in more players from the action-packed gaming genre, the major reason I chose the Vikingr theme is to do just that. This is because Metroidvania video games today seem to be dominated by male players. I'm hoping that by using a Vikingr theme, I might attract some of the female demographic. During the Viking Age, women were treated equally to males and had the same opportunities for status advancement. Due of this, I hope to have a more balanced demography, however it will lean more toward their male counterpart.
 
 The Path to Valhalla is a Metroidvania game, but by incorporating some themes common in Vikingr games, such as action packed blood and guts and a fascinating history behind them, will draw in more players from both the male and female demographics, though it's anticipated that more males will be playing.
+
+## Project Parameters
+
+### Constaints
+* Project Duration: 10/03/2023 - 26/03/2023
+* Alpha Testing Start Date: 24/04/2023
+* Engine: Unity
+* Planned Timeline Development: [Timeline Here](https://trello.com/b/tyKmCiMt/the-path-to-valhalla)
+* Minimum Requirements
+  - OS: Windows 7 or Higher
+  - CPU: Intel Pentium 4 2.00GHz
+  - GPU: ATI FireGL V7350
+  - RAM: 4GB
+  - Storage: 1GB
+  - Direct X: Version 10
+* Primary Programming Language: C# with Unity 
+* Team size: One person. Design and Programming
+* Project Methodology: By putting down the tasks in a way that makes it simple to keep track of what has to be done and what has already been done, the Kaban Methodology is used within an agile framework to ensure that the project is delivered by the deadlines outlined in advance.
+* Budget: $ 
+* Supported Software: 
