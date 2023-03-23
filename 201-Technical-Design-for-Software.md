@@ -146,6 +146,10 @@ It was important to me to use UI components that complemented the gameplay and i
 
 When I started to actually consider what type of game I wanted to build, I started to question why I wanted to make a platformer in the first place. Initially, I wanted a more minimal approach to the UI. Platform games hold a special place in my heart because I grew up playing them, starting with the original PS1 [Crash Bandicoot](https://en.wikipedia.org/wiki/Crash_Bandicoot_(video_game)), which isn't a 2D platformer but still holds a special place in my heart, and continuing with more recent titles like [Hollow Knight](https://store.steampowered.com/app/367520/Hollow_Knight/) and [Ori and the Blind Forest](https://store.steampowered.com/app/261570/Ori_and_the_Blind_Forest/). As a result, I've chosen to try to emulate these games in my own work by choosing a more vintage pixelated art style reminiscent of the platforming games from the late 1980s and early 1990s, a user interface that matches the theme of these nostalgic games, and generally making an effort to create a game that, in my opinion, brings back the platformer game style in a generation of AAA games that seem to have taken over the industry. This is not to suggest that I don't engage in AAA games because I enjoy playing them, as do many other people, but for this project, my interest in the Viking theme and nostalgia served as my main inspirations.
 
+Ori and the Blind Forest
+
+![Ori and the Blind Forest](https://www.gameuidatabase.com/uploads/OriandtheBlindForest04252020-081626_thumb.jpg)
+
 Hollow Knight
 
 ![Hollow Knight Start Screen](https://www.gameuidatabase.com/uploads/HollowKnight04262020-103146.jpg)
