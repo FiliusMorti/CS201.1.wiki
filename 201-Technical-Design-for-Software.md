@@ -13,13 +13,13 @@
    - High Concept
    - Themes
    - Selling Points
-3. Project Parameters
+3. Target Audience
+4. Project Parameters
    - Constaints
-4. Target Audience
-5. Gameplay Overview
+5. Points of Inspiration
+6. Gameplay Overview
    - Core Functionality and Mechanics
    - List of Features
-6. Points of Inspiration
 7. UI
    - UI Overview
    - Initial concept ideas
@@ -63,6 +63,17 @@ Some of the features I'm most thrilled to bring to the gaming world are as follo
 * Questing and Side Quests: With the addition of quests, the player will not be locked into one path and will have the option of completing side tasks to achieve more infamy in the hopes of reaching Valhalla. The quests will entail defeating foes and gathering goods. Although they are relatively prevalent, side quests are not always present in Metroidvania games.
 * Experience System: With this system it will allow the player to gain more HP (HitPoints) and Attack Power each time the character levels up. While the player's character levels up, the adversaries level up as well, becoming slightly easier than the player's previous level to give the player a sensation of power. Future versions of the game will feature a leveling system where players can select their talents. 
 
+## Target Audience
+The genre of Metroidvania games has been increasingly popular among gamers of all ages as a result of the games' well-liked gameplay features, which include side-scrolling, platformer stages, a big, interconnected map, etc.
+
+As a result, The Path of Valhalla is intended for both teenagers and adults. Although anyone from the age of 13 and up is the official target playing audience, the vast majority of the suggested target audience ages are between the ages of 13 and 40. The target audiences of games with comparable themes, aesthetics, or gameplay mechanics were investigated in order to establish this baseline age range.
+
+Our game would be aimed at anyone who appreciates a 2D platformer experience that follows an exploratory, action-packed story-driven journey with a variety of NPC's, opponents and collectibles to find and use to unlock new regions. The game would follow the gameplay style that makes this genre what it is.
+
+Bringing the Valhalla and Honor themes into a Metroidvania game will also target players who generally play Viking and/or medieval/fantasy games and are looking for a more action-adventure themed game to play alongside their usual medieval-fantasy games. In order to draw in more players from the action-packed gaming genre, the major reason I chose the Vikingr theme is to do just that. This is because Metroidvania video games today seem to be dominated by male players. I'm hoping that by using a Vikingr theme, I might attract some of the female demographic. During the Viking Age, women were treated equally to males and had the same opportunities for status advancement. Due of this, I hope to have a more balanced demography, however it will lean more toward their male counterpart.
+
+The Path to Valhalla is a Metroidvania game, but by incorporating some themes common in Vikingr games, such as action packed blood and guts and a fascinating history behind them, will draw in more players from both the male and female demographics, though it's anticipated that more males will be playing.
+
 ## Project Parameters
 
 ### Constaints
@@ -83,16 +94,8 @@ Some of the features I'm most thrilled to bring to the gaming world are as follo
 * Budget: $ 
 * Supported Software: 
 
-## Target Audience
-The genre of Metroidvania games has been increasingly popular among gamers of all ages as a result of the games' well-liked gameplay features, which include side-scrolling, platformer stages, a big, interconnected map, etc.
-
-As a result, The Path of Valhalla is intended for both teenagers and adults. Although anyone from the age of 13 and up is the official target playing audience, the vast majority of the suggested target audience ages are between the ages of 13 and 40. The target audiences of games with comparable themes, aesthetics, or gameplay mechanics were investigated in order to establish this baseline age range.
-
-Our game would be aimed at anyone who appreciates a 2D platformer experience that follows an exploratory, action-packed story-driven journey with a variety of NPC's, opponents and collectibles to find and use to unlock new regions. The game would follow the gameplay style that makes this genre what it is.
-
-Bringing the Valhalla and Honor themes into a Metroidvania game will also target players who generally play Viking and/or medieval/fantasy games and are looking for a more action-adventure themed game to play alongside their usual medieval-fantasy games. In order to draw in more players from the action-packed gaming genre, the major reason I chose the Vikingr theme is to do just that. This is because Metroidvania video games today seem to be dominated by male players. I'm hoping that by using a Vikingr theme, I might attract some of the female demographic. During the Viking Age, women were treated equally to males and had the same opportunities for status advancement. Due of this, I hope to have a more balanced demography, however it will lean more toward their male counterpart.
-
-The Path to Valhalla is a Metroidvania game, but by incorporating some themes common in Vikingr games, such as action packed blood and guts and a fascinating history behind them, will draw in more players from both the male and female demographics, though it's anticipated that more males will be playing.
+## Points of Inspiration
+The historical past and numerous online media sources can be used as sources of inspiration for this game. [Assassin's Creed: Valhalla](https://store.steampowered.com/app/2208920/Assassins_Creed_Valhalla/) and the [Vikings](https://en.wikipedia.org/wiki/Vikings_(TV_series)) TV series both serve as excellent sources of thematic inspiration. The TV show provides information since [Ragnar Lodbrok](https://en.wikipedia.org/wiki/Ragnar_Lodbrok) and [Björn Ironside](https://en.wikipedia.org/wiki/Björn_Ironside) have been the subject of a great deal of historical documentation.
 
 ## Gameplay Overview
 
@@ -133,9 +136,6 @@ The player will begin the game in the starting town, which serves as the primary
 | Quests           | The player's main objective is to reach Valhalla, although side quests that offer benefits like coin, weapons, consumables, and experience can be picked up from particular NPCs through quests. Such rewards are also offered by main story quests. |
 | Save Points      | There are many save locations scattered about the world that can be utilized to preserve the player's current data and serve as checkpoints in the event of death by resurrecting the player at the last save point they used. |
 | Weapons          | Throughout the game, the player will be able to choose from a variety of weapons. They can find weapons through exploring the world, killing enemies, and opening chests scattered about. Alternatively, the player can purchase weapons by interacting with NPC traders and using their collected coin. |
-
-## Points of Inspiration
-The historical past and numerous online media sources can be used as sources of inspiration for this game. [Assassin's Creed: Valhalla](https://store.steampowered.com/app/2208920/Assassins_Creed_Valhalla/) and the [Vikings](https://en.wikipedia.org/wiki/Vikings_(TV_series)) TV series both serve as excellent sources of thematic inspiration. The TV show provides information since [Ragnar Lodbrok](https://en.wikipedia.org/wiki/Ragnar_Lodbrok) and [Björn Ironside](https://en.wikipedia.org/wiki/Björn_Ironside) have been the subject of a great deal of historical documentation.
 
 ## UI
 
@@ -224,3 +224,4 @@ To sum up, the Viking theme and games like Hollow Knight and Ori and the Blind F
 8. [Ragnar Lodbrok](https://en.wikipedia.org/wiki/Ragnar_Lodbrok)
 9. [Björn Ironside](https://en.wikipedia.org/wiki/Björn_Ironside)
 10. [Metroidvania Servey](https://docs.google.com/forms/d/1ygHEnK5yw997T9t2h8GVBdhufngSz4e0EN7sYr9jFyc/viewanalytics) made by [r/Sirrandez](https://www.reddit.com/user/Sirradez/)
+
