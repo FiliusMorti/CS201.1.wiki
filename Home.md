@@ -176,3 +176,34 @@ Hollow Knight
 
 There will be a save point system that functions similarly to the one in Hollow Knight.
 
+### Lo-Fi UI Diagrams 
+
+[Link to Figma Lo-Fi board](https://www.figma.com/file/KViCsX8G3C2WpqUUaQVHC5/The-Path-To-Valhalla-LoFi-Diagram-v.0.01?node-id=0-1&t=QHEgy754xyijAgaa-0)
+
+Title Screen
+
+![Title Screen](https://github.com/FiliusMorti/CS201.1/blob/main/Title%20Screen.jpg)
+
+Pause Menu
+
+![Pause Menu](https://github.com/FiliusMorti/CS201.1/blob/main/image_2023-03-23_233357386.png)
+
+Player Screen
+
+![Player Screen](https://github.com/FiliusMorti/CS201.1/blob/main/image_2023-03-23_233637309.png)
+
+Death Screen
+
+![Death Screen](https://github.com/FiliusMorti/CS201.1/blob/main/image_2023-03-23_233709172.png)
+
+Options Menu
+
+![Options Menu](https://github.com/FiliusMorti/CS201.1/blob/main/image_2023-03-23_233422572.png)
+
+Audio Settings
+
+![Audio Settings](https://github.com/FiliusMorti/CS201.1/blob/main/image_2023-03-23_233507353.png)
+
+Video Settings
+
+![Video Settings](https://github.com/FiliusMorti/CS201.1/blob/main/image_2023-03-23_233603593.png)
