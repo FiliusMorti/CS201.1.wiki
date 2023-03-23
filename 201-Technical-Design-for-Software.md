@@ -207,3 +207,19 @@ Audio Settings
 Video Settings
 
 ![Video Settings](https://www.figma.com/proto/KViCsX8G3C2WpqUUaQVHC5/The-Path-To-Valhalla-LoFi-Diagram-v.0.01?node-id=1-49&scaling=contain&page-id=0%3A1)
+
+## Final Thoughts
+
+
+## References and Sources
+
+1. [Hollow Knight](https://store.steampowered.com/app/367520/Hollow_Knight/)
+2. [Ori and the Blind Forest](https://store.steampowered.com/app/261570/Ori_and_the_Blind_Forest/)
+3. [Assassins Creed: Valhalla](https://store.steampowered.com/app/2208920/Assassins_Creed_Valhalla/)
+4. [Xerodrifter's](https://store.steampowered.com/app/319140/Xeodrifter/)
+5. [The Underlying Allure of the Metroidvania](https://www.gamedeveloper.com/design/the-undying-allure-of-the-metroidvania)
+6. [Crash Bandicoot](https://en.wikipedia.org/wiki/Crash_Bandicoot_(video_game))
+7. [Vikings](https://en.wikipedia.org/wiki/Vikings_(TV_series))
+8. [Ragnar Lodbrok](https://en.wikipedia.org/wiki/Ragnar_Lodbrok)
+9. [Björn Ironside](https://en.wikipedia.org/wiki/Björn_Ironside)
+10. [Metroidvania Servey](https://docs.google.com/forms/d/1ygHEnK5yw997T9t2h8GVBdhufngSz4e0EN7sYr9jFyc/viewanalytics) re [r/Sirrandez](https://www.reddit.com/user/Sirradez/)
