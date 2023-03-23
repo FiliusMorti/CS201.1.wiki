@@ -128,9 +128,9 @@ The player will begin the game in the starting town, which serves as the primary
 | Feature          | Description                           |
 |------------------|---------------------------------------|
 | Combat           | The player can kill enemies with a light, heavy, or jumping and attacking strike as part of the combat function. If the player jumps and attacks, their chances of critically striking are increased. |
-| Enemy AI         |  The enemy AI will control how and what kind of enemies spawn throughout the game. There will be 3 to 5 distinct types of enemies in the pre-alpha version, with the possibility of 20+ in subsequent versions of the game. The enemy level increases as the player does. |
-| Inventory System |                                       |
-| Items            |                                       |
+| Enemy AI         | The enemy AI will control how and what kind of enemies spawn throughout the game. There will be 3 to 5 distinct types of enemies in the pre-alpha version, with the possibility of 20+ in subsequent versions of the game. The enemy level increases as the player does. |
+| Inventory System | In the pre-alpha version of the game, The Path to Valhalla will offer a simple inventory system that will develop over time. There will be room for weapons (which don't stack), consumables like potions (which stack), and quest items. (which will have their own inventory section) Chest inventory will have their own inventory system seperate to the playble character.|
+| Items            | The various item kinds that will be present in the game can be divided into the following groups. Weapons (Swords, Sheilds, and Axes), Consumables (Food, Potions), and quest items (The "Headguard of Odin"; this may or may not be available in pre-alpha) are all obtainable. |
 | Movement         |                                       |
 | Quests           |                                       |
 | Save Points      |                                       |
