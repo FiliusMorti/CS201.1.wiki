@@ -1,6 +1,6 @@
 # The Path to Valhalla
 
-###  Developer: John Bernard Hope Adams
+###  Developer: John Bernard Hope Adams (FiliusMorti)
 
 ***
 
