@@ -148,10 +148,18 @@ When I started to actually consider what type of game I wanted to build, I start
 
 Ori and the Blind Forest
 
-![Ori and the Blind Forest](https://www.gameuidatabase.com/uploads/OriandtheBlindForest04252020-081626_thumb.jpg)
+![Ori and the Blind Forest Start Screen](https://www.gameuidatabase.com/uploads/OriandtheBlindForest04252020-081626_thumb.jpg)
 
 Hollow Knight
 
 ![Hollow Knight Start Screen](https://www.gameuidatabase.com/uploads/HollowKnight04262020-103146.jpg)
 
-I intend to have the game's title in large format, taking up the upper middle area of the screen, using my design ideas and inspirations as a guide. This is a continuation of a pattern where the title occupies a sizable amount of the screen, as seen in the game screenshot shown above. To actively inform the player that this is a setting they will frequently encounter, the background of my title screen will show the town from the game. 
+I intend to have the game's title in large format, taking up the upper middle area of the screen, using my design ideas and inspirations as a guide. This is a continuation of a pattern where the title occupies a sizable amount of the screen, as seen in the game screenshot shown above. To actively inform the player that this is a setting they will frequently encounter, the background of my title screen will show the town from the game.
+
+Ori and the Blind Forest
+
+![Ori and The Blind Forest Forest](https://cdn.cloudflare.steamstatic.com/steam/apps/261570/ss_c617379b9d195eed0342f3ecf86898513e702b96.1920x1080.jpg?t=1667504148)
+
+Hollow Knight
+
+![Hollow Knight Death Screen](https://i.redd.it/sg9mdxzmtfy51.jpg)
