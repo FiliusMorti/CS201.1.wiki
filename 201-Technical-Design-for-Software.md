@@ -186,27 +186,27 @@ Title Screen
 
 Pause Menu
 
-![Pause Menu](https://www.figma.com/proto/KViCsX8G3C2WpqUUaQVHC5/The-Path-To-Valhalla-LoFi-Diagram-v.0.01?node-id=1-18&scaling=contain&page-id=0%3A1)
+![Pause Menu](https://github.com/FiliusMorti/CS201.1/blob/main/image_2023-03-23_233357386.png)
 
 Player Screen
 
-![Player Screen](https://www.figma.com/proto/KViCsX8G3C2WpqUUaQVHC5/The-Path-To-Valhalla-LoFi-Diagram-v.0.01?node-id=1-58&scaling=contain&page-id=0%3A1)
+![Player Screen](https://github.com/FiliusMorti/CS201.1/blob/main/image_2023-03-23_233637309.png)
 
 Death Screen
 
-![Death Screen](https://www.figma.com/proto/KViCsX8G3C2WpqUUaQVHC5/The-Path-To-Valhalla-LoFi-Diagram-v.0.01?node-id=1-79&scaling=contain&page-id=0%3A1)
+![Death Screen](https://github.com/FiliusMorti/CS201.1/blob/main/image_2023-03-23_233709172.png)
 
 Options Menu
 
-![Options Menu](https://www.figma.com/proto/KViCsX8G3C2WpqUUaQVHC5/The-Path-To-Valhalla-LoFi-Diagram-v.0.01?node-id=1-36&scaling=contain&page-id=0%3A1)
+![Options Menu](https://github.com/FiliusMorti/CS201.1/blob/main/image_2023-03-23_233422572.png)
 
 Audio Settings
 
-![Audio Settings](https://www.figma.com/proto/KViCsX8G3C2WpqUUaQVHC5/The-Path-To-Valhalla-LoFi-Diagram-v.0.01?node-id=1-41&scaling=contain&page-id=0%3A1)
+![Audio Settings](https://github.com/FiliusMorti/CS201.1/blob/main/image_2023-03-23_233507353.png)
 
 Video Settings
 
-![Video Settings](https://www.figma.com/proto/KViCsX8G3C2WpqUUaQVHC5/The-Path-To-Valhalla-LoFi-Diagram-v.0.01?node-id=1-49&scaling=contain&page-id=0%3A1)
+![Video Settings](https://github.com/FiliusMorti/CS201.1/blob/main/image_2023-03-23_233603593.png)
 
 ## Final Thoughts
 
