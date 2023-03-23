@@ -19,13 +19,13 @@
 5. Gameplay Overview
    - Core Functionality and Mechanics
    - List of Features
-6. Inspiration
-7. UI
+6. UI
+   - Inspiration
    - UI Overview
    - Initial concept ideas
    - UI Diagrams in Lo-Fi
-8. Final Thoughts
-9. References and Sources
+7. Final Thoughts
+8. References and Sources
 
 ***
 
