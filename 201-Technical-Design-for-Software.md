@@ -19,13 +19,13 @@
 5. Gameplay Overview
    - Core Functionality and Mechanics
    - List of Features
-6. UI
-   - Inspiration
+6. Points of Inspiration
+7. UI
    - UI Overview
    - Initial concept ideas
    - UI Diagrams in Lo-Fi
-7. Final Thoughts
-8. References and Sources
+8. Final Thoughts
+9. References and Sources
 
 ***
 
@@ -134,10 +134,10 @@ The player will begin the game in the starting town, which serves as the primary
 | Save Points      | There are many save locations scattered about the world that can be utilized to preserve the player's current data and serve as checkpoints in the event of death by resurrecting the player at the last save point they used. |
 | Weapons          | Throughout the game, the player will be able to choose from a variety of weapons. They can find weapons through exploring the world, killing enemies, and opening chests scattered about. Alternatively, the player can purchase weapons by interacting with NPC traders and using their collected coin. |
 
-## UI
-
-### Inspiration
+## Pints of Inspiration
 The historical past and numerous online media sources can be used as sources of inspiration for this game. [Assassin's Creed: Valhalla](https://store.steampowered.com/app/2208920/Assassins_Creed_Valhalla/) and the [Vikings](https://en.wikipedia.org/wiki/Vikings_(TV_series)) TV series both serve as excellent sources of thematic inspiration. The TV show provides information since [Ragnar Lodbrok](https://en.wikipedia.org/wiki/Ragnar_Lodbrok) and [Björn Ironside](https://en.wikipedia.org/wiki/Björn_Ironside) have been the subject of a great deal of historical documentation.
+
+## UI
 
 ### UI Overview
 I looked at various games within the similar genre of play-style in order to gain an understanding of how these games were often laid out before I started designing the first thoughts for UI design ideas. I specifically drew inspiration from and references from the video games Hollow Knight and Ori and the Blind Forest.
