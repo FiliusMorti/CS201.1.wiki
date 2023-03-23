@@ -97,6 +97,6 @@ The Path to Valhalla is a Metroidvania game, but by incorporating some themes co
 ## Gameplay Overview
 
 ### Core Functionality and Mechanics
-The Path to Valhalla will be a game that follows a single, large interconnected level/map with various 'areas' throughout this map featuring the well-known platformer styles gameplay. The game draws its more common gameplay mechanics from other Metroidvania games, such as Hollow Knight and Ori and the Blind Forest as inspiration from Metroidvania, and Assassins Creed: Valhalla as inspiration from the Viking setting and theme. Metroidvania games have an attraction that is described by developers like Xerodrifters Jools Watsham of Renegade Kids. 
-> "You are the story. You are the adventure. It is up to you to discover where to go and unearth the mysteries of the world you're stuck in,"
+The Path to Valhalla will be a game that follows a single, large interconnected level/map with various 'areas' throughout this map featuring the well-known platformer styles gameplay. The game draws its more common gameplay mechanics from other Metroidvania games, such as Hollow Knight and Ori and the Blind Forest as inspiration from Metroidvania, and Assassins Creed: Valhalla as inspiration from the Viking setting and theme. Metroidvania games have an attraction that is described by developers like Xerodrifters Jools Watsham of Renegade Kid. 
+> "You are the story. You are the adventure. It is up to you to discover where to go and unearth the mysteries of the world you're stuck in," - Jools Watsham (Renegade Kid)
 
