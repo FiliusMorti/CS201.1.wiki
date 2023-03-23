@@ -55,8 +55,15 @@ The player will travel around the English countryside that their forefathers had
 
 
 ### Selling Points
+The Path to Valhalla is based in a Viking environment with fantasy aspects, allowing the possibility of introducing a magick system in the future open. This game will allow you to interact with a variety of NPCs and face a variety of enemies. In future editions of the game, I plan to add the ability to select among a couple of playable characters. 
 
-## Project Paramaters
+Some of the features I'm most thrilled to bring to the gaming world are as follows: 
+
+* Enemy system: It's crucial for the player to face opponents who are both somewhat difficult and not extremely simple to defeat in an enemy system. Future revisions of the game will also include the addition of new enemies.
+* Questing and Side Quests: With the addition of quests, the player will not be locked into one path and will have the option of completing side tasks to achieve more infamy in the hopes of reaching Valhalla. The quests will entail defeating foes and gathering goods. Although they are relatively prevalent, side quests are not always present in Metroidvania games.
+* Experience System: With this system it will allow the player to gain more HP (HitPoints) and Attack Power each time the character levels up. While the player's character levels up, the adversaries level up as well, becoming slightly easier than the player's previous level to give the player a sensation of power. Future versions of the game will feature a leveling system where players can select their talents. 
+
+## Project Parameters
 
 ### Constaints
 * Project Duration: 10/03/2023 - 26/03/2023
@@ -83,6 +90,6 @@ As a result, The Path of Valhalla is intended for both teenagers and adults. Alt
 
 Our game would be aimed at anyone who appreciates a 2D platformer experience that follows an exploratory, action-packed story-driven journey with a variety of NPC's, opponents and collectibles to find and use to unlock new regions. The game would follow the gameplay style that makes this genre what it is.
 
-Bringing the Valhalla and Honor themes into a Metroidvania game will hopefully also target players who generally play Viking and/or medieval/fantasy games and are looking for a more action-adventure themed game to play alongside their usual medieval-fantasy games. In order to draw in more players from the action-packed gaming genre, the major reason I chose the Vikingr theme is to do just that. This is because Metroidvania video games today seem to be dominated by male players. I'm hoping that by using a Vikingr theme, I might attract some of the female demographic. During the Viking Age, women were treated equally to males and had the same opportunities for status advancement. Due of this, I hope to have a more balanced demography, however it will lean more toward their male counterpart.
+Bringing the Valhalla and Honor themes into a Metroidvania game will also target players who generally play Viking and/or medieval/fantasy games and are looking for a more action-adventure themed game to play alongside their usual medieval-fantasy games. In order to draw in more players from the action-packed gaming genre, the major reason I chose the Vikingr theme is to do just that. This is because Metroidvania video games today seem to be dominated by male players. I'm hoping that by using a Vikingr theme, I might attract some of the female demographic. During the Viking Age, women were treated equally to males and had the same opportunities for status advancement. Due of this, I hope to have a more balanced demography, however it will lean more toward their male counterpart.
 
 The Path to Valhalla is a Metroidvania game, but by incorporating some themes common in Vikingr games, such as action packed blood and guts and a fascinating history behind them, will draw in more players from both the male and female demographics, though it's anticipated that more males will be playing.
