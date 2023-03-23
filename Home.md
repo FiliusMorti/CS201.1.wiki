@@ -93,3 +93,6 @@ The Path to Valhalla is a Metroidvania game, but by incorporating some themes co
 * Project Methodology: By putting down the tasks in a way that makes it simple to keep track of what has to be done and what has already been done, the Kaban Methodology is used within an agile framework to ensure that the project is delivered by the deadlines outlined in advance.
 * Budget: $ 
 * Supported Software: 
+
+## Points of Inspiration
+The historical past and numerous online media sources can be used as sources of inspiration for this game. [Assassin's Creed: Valhalla](https://store.steampowered.com/app/2208920/Assassins_Creed_Valhalla/) and the [Vikings](https://en.wikipedia.org/wiki/Vikings_(TV_series)) TV series both serve as excellent sources of thematic inspiration. The TV show provides information since [Ragnar Lodbrok](https://en.wikipedia.org/wiki/Ragnar_Lodbrok) and [Björn Ironside](https://en.wikipedia.org/wiki/Björn_Ironside) have been the subject of a great deal of historical documentation.
