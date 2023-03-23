@@ -122,3 +122,16 @@ The player will be returned to their last save point if they die at any time dur
 You should anticipate the following gameplay story in the pre-alpha release:
 
 The player will begin the game in the starting town, which serves as the primary hub and is where most of the game's objectives will be provided. The player can interact with traders in this area and make purchases from them by talking to them. The Path to Valhalla's opening arc will be implemented and given as much depth as is practical for a pre-alpha release. (More main story and side quests will be implemented in future releases of the game as it evolves and expands).
+
+### List of Features
+
+| Feature          | Description                           |
+|------------------|---------------------------------------|
+| Combat           |                                       |
+| Enemy AI         |                                       |
+| Inventory System |                                       |
+| Items            |                                       |
+| Movement         |                                       |
+| Quests           |                                       |
+| Save Points      |                                       |
+| Weapons          |                                       |
