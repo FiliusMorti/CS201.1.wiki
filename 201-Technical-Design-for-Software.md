@@ -97,7 +97,6 @@ The Path to Valhalla is a Metroidvania game, but by incorporating some themes co
 ## Gameplay Overview
 
 ### Core Functionality and Mechanics
-
 The Path to Valhalla will be a game that follows a single, large interconnected level/map with various 'areas' throughout this map featuring the well-known platformer styles gameplay. The game draws its more common gameplay mechanics from other Metroidvania games, such as [Hollow Knight](https://store.steampowered.com/app/367520/Hollow_Knight/) and [Ori and the Blind Forest](https://store.steampowered.com/app/261570/Ori_and_the_Blind_Forest/) as inspiration from Metroidvania, and [Assassins Creed: Valhalla](https://store.steampowered.com/app/2208920/Assassins_Creed_Valhalla/) as inspiration from the Viking setting and theme. Metroidvania games have an attraction that is described by developers like [Xerodrifter's](https://store.steampowered.com/app/319140/Xeodrifter/) Jools Watsham of Renegade Kid. 
 > "You are the story. You are the adventure. It is up to you to discover where to go and unearth the mysteries of the world you're stuck in," - Jools Watsham (Renegade Kid)
 
@@ -124,7 +123,6 @@ You should anticipate the following gameplay story in the pre-alpha release:
 The player will begin the game in the starting town, which serves as the primary hub and is where most of the game's objectives will be provided. The player can interact with traders in this area and make purchases from them by talking to them. The Path to Valhalla's opening arc will be implemented and given as much depth as is practical for a pre-alpha release. (More main story and side quests will be implemented in future releases of the game as it evolves and expands).
 
 ### List of Features
-
 | Feature          | Description                           |
 |------------------|---------------------------------------|
 | Combat           | The player can kill enemies with a light, heavy, or jumping and attacking strike as part of the combat function. If the player jumps and attacks, their chances of critically striking are increased. |
@@ -134,4 +132,9 @@ The player will begin the game in the starting town, which serves as the primary
 | Movement         | Being able to move about is a fundamental but important aspect of a game. The player's character will jog left or right to traverse across the map (because it is a 2D game), and the player will also be able to run/sprint by pressing the 'shift' key. The playable character will also be able to jump by using the "spacebar" to move across the map and onto other platforms or locations. |
 | Quests           | The player's main objective is to reach Valhalla, although side quests that offer benefits like coin, weapons, consumables, and experience can be picked up from particular NPCs through quests. Such rewards are also offered by main story quests. |
 | Save Points      | There are many save locations scattered about the world that can be utilized to preserve the player's current data and serve as checkpoints in the event of death by resurrecting the player at the last save point they used. |
-| Weapons          | Throughout the game, the player will be able to choose from a variety of weapons. They can find weapons through exploring the world, killing enemies, and opening chests scattered about. Alternatively, the player can purchase weapons by interacting with NPC traders and using their collected coin.                                            |
+| Weapons          | Throughout the game, the player will be able to choose from a variety of weapons. They can find weapons through exploring the world, killing enemies, and opening chests scattered about. Alternatively, the player can purchase weapons by interacting with NPC traders and using their collected coin. |
+
+## UI
+
+### Inspiration
+The historical past and numerous online media sources can be used as sources of inspiration for this game. [Assassin's Creed: Valhalla](https://store.steampowered.com/app/2208920/Assassins_Creed_Valhalla/) and the [Vikings](https://en.wikipedia.org/wiki/Vikings_(TV_series)) TV series both serve as excellent sources of thematic inspiration. The TV show provides information since [Ragnar Lodbrok](https://en.wikipedia.org/wiki/Ragnar_Lodbrok) and [Björn Ironside](https://en.wikipedia.org/wiki/Björn_Ironside) have been the subject of a great deal of historical documentation.
