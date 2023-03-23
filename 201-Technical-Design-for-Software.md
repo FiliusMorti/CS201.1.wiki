@@ -210,6 +210,7 @@ Video Settings
 
 ## Final Thoughts
 
+To sum up, the Viking theme and games like Hollow Knight and Ori and the Blind Forest served as inspiration for this game. It belongs to the Metroidvania subgenre and is geared toward both teenagers and adults. A combat system, enemy AI, quests, and an inventory system are among the game's features. A Title Screen, Pause and Options menus, Player screen, and Death Screen are among of the UI's features. All of these are features aimed to create an experience where the player feels like they are experiencing a fantastical Vikingr setting. 
 
 ## References and Sources
 
