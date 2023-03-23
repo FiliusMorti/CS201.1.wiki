@@ -1,6 +1,6 @@
-# The Path to Valhalla (In Work)
+# The Path to Valhalla
 
-###  Developer: John Bernard Hope Adams
+###  Developer: John Bernard Hope Adams (FiliusMorti)
 
 ***
 
@@ -186,7 +186,7 @@ Title Screen
 
 Pause Menu
 
-![Pause Menu](https://github.com/FiliusMorti/CS201.1/blob/main/image_2023-03-23_233357386.png)
+![Pause Menu](https://github.com/FiliusMorti/CS201.1/blob/main/image_2023-03-23_235639809.png)
 
 Player Screen
 
@@ -223,5 +223,4 @@ To sum up, the Viking theme and games like Hollow Knight and Ori and the Blind F
 7. [Vikings](https://en.wikipedia.org/wiki/Vikings_(TV_series))
 8. [Ragnar Lodbrok](https://en.wikipedia.org/wiki/Ragnar_Lodbrok)
 9. [Björn Ironside](https://en.wikipedia.org/wiki/Björn_Ironside)
-10. [Metroidvania Servey](https://docs.google.com/forms/d/1ygHEnK5yw997T9t2h8GVBdhufngSz4e0EN7sYr9jFyc/viewanalytics) made by [r/Sirrandez](https://www.reddit.com/user/Sirradez/)
-
+10. [Metroidvania Survey](https://docs.google.com/forms/d/1ygHEnK5yw997T9t2h8GVBdhufngSz4e0EN7sYr9jFyc/viewanalytics) made by [r/Sirrandez](https://www.reddit.com/user/Sirradez/)
