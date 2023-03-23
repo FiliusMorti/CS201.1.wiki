@@ -29,4 +29,37 @@
 
 ***
 
+## Executive Summary
+
+### Overview
+The Path to Valhalla is a 2D platformer which seeks to fit within the Metroidvania subgenre, something I particularly appreciate. The sudden boom in the indie market over the past few years has given players the opportunity to imagine the unlimited possibilities the genre can carry while yet adhering to the traditional platforming style. I knew I would like to include a topic that I had previously found interesting and had incorporated into some of my twitch.tv livestreams when I was originally considering the early concepts and design ideas surrounding this game. After giving that some thought, I decided I wanted to use a Vikingr Fantasy setting for my theme.
+
+### Mission Statement
+_To create an action-adventure platformer with fantasy elements that tells a tale about the player's trip to Valhalla as a Vikingr by battling foes and supporting your clan._
+
+### High Concept
+The Path to Valhalla is a 2D Metroidvania style single player game with some platformer influences. It follows the player's character, who was reared in the Old Norse world as an axe-wielding berserker fighting with clan members so that, upon death, they will be permitted access to Valhalla so that they may feast and drink with Odin and speak of fights and the powerful monsters that they have slaughtered over food and drink. The player first needs to prove to their clan that they are a fierce warrior before they can be granted the honour. The player has to repel waves of adversaries, including, to mention a few, ogres, slimes, and the undead.
+
+The player will travel around the English countryside that their forefathers had settled in, passing through lush woodlands, lively villages, and the occasional dungeon. The player's character must defeat all foes in each region to gather food and war trophies that they can then bring back to their clan to celebrate conquests as they advance towards Valhalla.
+
+### Themes
+
+* Environment
+   - There are numerous different species living in the habitat the player character is in. As previously noted, the player will encounter a variety of monsters as well as a number of NPCs who will give them objectives so they can advance on the path to Valhalla.
+* Honour
+   - Honor is akin to a code for a Vikingr. It's crucial for them to uphold honour in the Old Norse world if they want to enter Valhalla. The player's character is determined to venture forth into the world to uphold the honour of their clan by becoming increasingly recognisable throughout the regions as someone to be admired by their own people and dreaded by those who stand in their way.
+* Power
+   - By fulfilling objectives to help the clan by being able to provide for them, the player's character will become a more recognisable Vikingr. By rising to the position of clan Jarl, the player will be able to increase both their wealth and power.
+* Valhalla
+   - Only the slain warriors that the god Odin regarded deserving and brave enough could reach Valhalla, therefore the thought of an afterlife in Valhalla was a powerful motivational force for the Vikings, especially before they entered combat. The Vikings' manner of life and how they honoured the dead were influenced by this concept.
+
+
+### Selling Points
+The Path to Valhalla is based in a Viking environment with fantasy aspects, allowing the possibility of introducing a magick system in the future open. This game will allow you to interact with a variety of NPCs and face a variety of enemies. In future editions of the game, I plan to add the ability to select among a couple of playable characters. 
+
+Some of the features I'm most thrilled to bring to the gaming world are as follows: 
+
+* Enemy system: It's crucial for the player to face opponents who are both somewhat difficult and not extremely simple to defeat in an enemy system. Future revisions of the game will also include the addition of new enemies.
+* Questing and Side Quests: With the addition of quests, the player will not be locked into one path and will have the option of completing side tasks to achieve more infamy in the hopes of reaching Valhalla. The quests will entail defeating foes and gathering goods. Although they are relatively prevalent, side quests are not always present in Metroidvania games.
+* Experience System: With this system it will allow the player to gain more HP (HitPoints) and Attack Power each time the character levels up. While the player's character levels up, the adversaries level up as well, becoming slightly easier than the player's previous level to give the player a sensation of power. Future versions of the game will feature a leveling system where players can select their talents. 
 
