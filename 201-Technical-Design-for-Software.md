@@ -127,11 +127,11 @@ The player will begin the game in the starting town, which serves as the primary
 
 | Feature          | Description                           |
 |------------------|---------------------------------------|
-| Combat           |                                       |
-| Enemy AI         |                                       |
+| Combat           | The player can kill enemies with a light, heavy, or jumping and attacking strike as part of the combat function. If the player jumps and attacks, their chances of critically striking are increased. |
+| Enemy AI         |  The enemy AI will control how and what kind of enemies spawn throughout the game. There will be 3 to 5 distinct types of enemies in the pre-alpha version, with the possibility of 20+ in subsequent versions of the game. The enemy level increases as the player does. |
 | Inventory System |                                       |
 | Items            |                                       |
 | Movement         |                                       |
 | Quests           |                                       |
 | Save Points      |                                       |
-| Weapons          |                                       |
+| Weapons          | Throughout the game, the player will be able to choose from a variety of weapons. They can find weapons through exploring the world, killing enemies, and opening chests scattered about. Alternatively, the player can purchase weapons by interacting with NPC traders and using their collected coin.                                            |
