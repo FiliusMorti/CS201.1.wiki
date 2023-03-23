@@ -93,3 +93,7 @@ Our game would be aimed at anyone who appreciates a 2D platformer experience tha
 Bringing the Valhalla and Honor themes into a Metroidvania game will also target players who generally play Viking and/or medieval/fantasy games and are looking for a more action-adventure themed game to play alongside their usual medieval-fantasy games. In order to draw in more players from the action-packed gaming genre, the major reason I chose the Vikingr theme is to do just that. This is because Metroidvania video games today seem to be dominated by male players. I'm hoping that by using a Vikingr theme, I might attract some of the female demographic. During the Viking Age, women were treated equally to males and had the same opportunities for status advancement. Due of this, I hope to have a more balanced demography, however it will lean more toward their male counterpart.
 
 The Path to Valhalla is a Metroidvania game, but by incorporating some themes common in Vikingr games, such as action packed blood and guts and a fascinating history behind them, will draw in more players from both the male and female demographics, though it's anticipated that more males will be playing.
+
+## Gameplay Overview
+
+### Core Functionality and Mechanics
