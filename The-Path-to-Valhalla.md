@@ -186,7 +186,7 @@ Title Screen
 
 Pause Menu
 
-![Pause Menu](https://github.com/FiliusMorti/CS201.1/blob/main/image_2023-03-23_233357386.png)
+![Pause Menu](https://github.com/FiliusMorti/CS201.1/blob/main/image_2023-03-23_235639809.png)
 
 Player Screen
 
