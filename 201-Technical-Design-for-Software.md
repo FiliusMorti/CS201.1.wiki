@@ -170,5 +170,7 @@ Ori and the Blind Forest
 
 Hollow Knight
 
+![Hollow Knight Save Point](https://steamuserimages-a.akamaihd.net/ugc/92726830873361259/8635EC3AEED3A4452CC070DD6DFD538AD825BD2E/?imw=1024&imh=576&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true)
+
 ![Hollow Knight Death Screen](https://i.redd.it/sg9mdxzmtfy51.jpg)
 
