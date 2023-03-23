@@ -1,4 +1,4 @@
-# The Path to Valhalla (In Work)
+# The Path to Valhalla
 
 ###  Developer: John Bernard Hope Adams
 
